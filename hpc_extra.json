@@ -86,6 +86,49 @@
     ]
   ],
   [
+    "HPC+QC",
+    "Call for Contributions at \u00e2\u0080\u009c4th High Performance Computing meets Quantum Computing\u00e2\u0080\u009d (HPC+QC\u00e2\u0080\u009927)",
+    [
+      null
+    ],
+    [
+      "Custom"
+    ],
+    "Distributed computing and systems software",
+    [
+      null,
+      "20270112",
+      null,
+      null,
+      "20270628",
+      "20270630",
+      null,
+      true,
+      null,
+      null,
+      true,
+      true,
+      "https://hpc-qc.github.io/2027/",
+      null
+    ],
+    [
+      null,
+      "20280112",
+      null,
+      null,
+      "20280628",
+      "20280630",
+      null,
+      false,
+      null,
+      null,
+      false,
+      false,
+      "https://hpc-qc.github.io/2027/",
+      null
+    ]
+  ],
+  [
     "AHPC",
     "The 4th Workshop on Accelerated HPC in the Cloud-Edge Continuum",
     [
@@ -1032,49 +1075,6 @@
     ]
   ],
   [
-    "HPC+QC",
-    "Call for Contributions at \u00e2\u0080\u009c3rd High Performance Computing meets Quantum Computing\u00e2\u0080\u009d (HPC+QC\u00e2\u0080\u009926)",
-    [
-      null
-    ],
-    [
-      "Custom"
-    ],
-    "Distributed computing and systems software",
-    [
-      null,
-      "20260114",
-      null,
-      null,
-      "20260629",
-      "20260701",
-      null,
-      true,
-      null,
-      null,
-      true,
-      true,
-      "https://hpc-qc.github.io/2026/",
-      null
-    ],
-    [
-      null,
-      "20270114",
-      null,
-      null,
-      "20270629",
-      "20270701",
-      null,
-      false,
-      null,
-      null,
-      false,
-      false,
-      "https://hpc-qc.github.io/2026/",
-      null
-    ]
-  ],
-  [
     "HPCoSiMC - PDP",
     "Special Session on High Performance Computing for Similarity on Massive & Complex data  (Deadline Extension)",
     [
@@ -1559,7 +1559,7 @@
     "Distributed computing and systems software",
     [
       null,
-      "20261129",
+      "20261204",
       null,
       "20261204",
       "20261218",
@@ -1575,7 +1575,7 @@
     ],
     [
       null,
-      "20271129",
+      "20271204",
       null,
       "20271204",
       "20271218",
@@ -1647,7 +1647,7 @@
       null,
       "20260918",
       null,
-      "20260921",
+      "20260918",
       "20260928",
       "20260930",
       null,
@@ -1656,14 +1656,14 @@
       true,
       true,
       true,
-      "https://www.aischolar.com/conference/ccpcdl2026?invite=wiki",
+      "https://ais.cn/u/VVVvMj",
       null
     ],
     [
       null,
       "20270918",
       null,
-      "20270921",
+      "20270918",
       "20270928",
       "20270930",
       null,
@@ -1672,7 +1672,7 @@
       false,
       false,
       false,
-      "https://www.aischolar.com/conference/ccpcdl2026?invite=wiki",
+      "https://ais.cn/u/VVVvMj",
       null
     ]
   ],
@@ -1863,8 +1863,8 @@
       "20261212",
       "20270123",
       "20270130",
-      "20270220",
-      "20270221",
+      "20270730",
+      "20270731",
       null,
       true,
       true,
@@ -1879,8 +1879,8 @@
       "20271212",
       "20280123",
       "20280130",
-      "20280220",
-      "20280221",
+      "20280730",
+      "20280731",
       null,
       false,
       false,

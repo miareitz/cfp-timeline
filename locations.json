@@ -899,6 +899,10 @@
     "continent": "(unknown)",
     "raw": "5* St. Raphael Resort and Marina, Limass"
   },
+  "ECSCW": {
+    "continent": "(unknown)",
+    "raw": "5* St. Raphael Resort and Marina, Limass"
+  },
   "ECSQARU": {
     "continent": "Europe",
     "raw": "Hagen, Germany"
@@ -1074,6 +1078,10 @@
   "FAST": {
     "continent": "North America",
     "raw": "Santa Clara, CA"
+  },
+  "FCCM": {
+    "continent": "North America",
+    "raw": "Provo, Utah, USA"
   },
   "FCT": {
     "continent": "Europe",
@@ -1878,6 +1886,10 @@
   "ICVR": {
     "continent": "Europe",
     "raw": "Cardiff University, Cardiff, UK"
+  },
+  "ICWE": {
+    "continent": "Europe",
+    "raw": "Izola, Slovenia"
   },
   "ICWMC": {
     "continent": "Europe",
@@ -3010,6 +3022,10 @@
   "SIGCOMM": {
     "continent": "Europe",
     "raw": "Coimbra, Portugal"
+  },
+  "SIGGRAPH": {
+    "continent": "North America",
+    "raw": "Anaheim, CA, USA"
   },
   "SIGIR": {
     "continent": "Australia",
