@@ -3319,6 +3319,10 @@
     "continent": "North America",
     "raw": "Menlo Park, California, USA"
   },
+  "VTC": {
+    "continent": "Europe",
+    "raw": "Hamburg, Germany"
+  },
   "W2GIS": {
     "continent": "North America",
     "raw": "Mexico City"
