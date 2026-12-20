@@ -171,6 +171,10 @@
     "continent": "Europe",
     "raw": "Pozna\u00c5\u0084, Poland"
   },
+  "AMTE++": {
+    "continent": "Europe",
+    "raw": "Pozna\u00c5\u0084, Poland"
+  },
   "ANT": {
     "continent": "(unknown)",
     "raw": "Istanbul, Turkiye"
@@ -350,6 +354,10 @@
   "BIS": {
     "continent": "Europe",
     "raw": "Prague, Czech Republic"
+  },
+  "BLED": {
+    "continent": "Europe",
+    "raw": "Bled, Slovenia"
   },
   "BMSB": {
     "continent": "South America",
